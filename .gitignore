@@ -1,0 +1,30 @@
+# Local Terraform state and plan files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+
+# Plan output
+*.tfplan
+*.tfplan.*
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files that may hold secrets
+terraform.tfvars
+*.auto.tfvars
+
+# Provider plugins and modules
+.terraform/
+# Note: .terraform.lock.hcl SHOULD be committed for reproducible builds.
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
